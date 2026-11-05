@@ -15,7 +15,6 @@
 6. [📝 Contribution Guidelines](#-contribution-guidelines)
 7. [🐛 Reporting Issues and Suggestions](#-reporting-issues-and-suggestions)
 8. [🙏 Credits and Acknowledgements](#-credits-and-acknowledgements)
-9. [📚 Related Wiki Pages](#-related-wiki-pages)
 
 ## 📋 Project Information
 
@@ -151,15 +150,7 @@ The following information identifies the project and its purpose:
 
 **🔗 Third-Party Resources:** External libraries, development tools, and media assets will be acknowledged when the technologies and resources used by the project are confirmed.
 
-## 📚 Related Wiki Pages
 
-Explore the other WanderWise Adventures documentation pages:
-
-- ✨ **[Feature and Usage](Feature-and-usage)** – Detailed information about the application's main features and travel-planning activities.
-- 🏡 **[Home](Home)** – Project overview, description, goals, and application information.
-- ⚙️ **[Installation and Setup](installation-and-setup)** – General installation, access, and setup guidance.
-
----
 
 🌍 **WanderWise Adventures**
 
