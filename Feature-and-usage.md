@@ -16,7 +16,6 @@
 3. [🚀 How to Use WanderWise Adventures](#-how-to-use-wanderwise-adventures)
 4. [⭐ Benefits of the Application](#-benefits-of-the-application)
 5. [💡 Travel Planning Tips](#-travel-planning-tips)
-6. [📖 Related Wiki Pages](#-related-wiki-pages)
 
 ## 🌍 Introduction
 
@@ -161,15 +160,6 @@ For a more organized vacation-planning experience, users should consider the fol
 6. ✈️ Verify travel requirements, schedules, prices, and reservations through official providers.
 7. 🔒 Keep important travel information secure.
 
-## 📖 Related Wiki Pages
-
-Explore the other WanderWise Adventures documentation pages:
-
-- 🤝 **[Contributing and Project Info](Contributing-and-project-info)** – Project details, contribution guidelines, and credits.
-- 🏡 **[Home](Home)** – Project overview, description, goals, and application information.
-- ⚙️ **[Installation and Setup](installation-and-setup)** – Installation requirements, access, and setup guidance.
-
----
 
 🌍 **WanderWise Adventures**
 
