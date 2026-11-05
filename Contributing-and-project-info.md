@@ -155,5 +155,3 @@ The following information identifies the project and its purpose:
 🌍 **WanderWise Adventures**
 
 *✈️ Plan your journey. Discover new destinations. Organize your dream vacation.*
-
-© 2026 WanderWise Adventures. All Rights Reserved.
