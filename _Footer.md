@@ -1,0 +1,1 @@
+© 2026 WanderWise Adventures. All Rights Reserved.
