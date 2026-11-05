@@ -77,15 +77,6 @@ Once access is available, users can start exploring destinations, creating itine
 
 For more detailed information, refer to the following Wiki pages.
 
-## 📖 Wiki Documentation
-
-Explore the other documentation pages to learn more about WanderWise Adventures:
-
-- 🤝 **[Contributing and Project Info](Contributing-and-project-info)** – Project information, contribution guidelines, and credits.
-- ✨ **[Feature and Usage](Feature-and-usage)** – Detailed information about the application's main features and how to use them.
-- ⚙️ **[Installation and Setup](installation-and-setup)** – Installation requirements, setup guidance, and getting started instructions.
-
----
 
 🌍 **WanderWise Adventures**
 
