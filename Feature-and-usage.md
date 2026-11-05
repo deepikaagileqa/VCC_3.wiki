@@ -164,5 +164,3 @@ For a more organized vacation-planning experience, users should consider the fol
 🌍 **WanderWise Adventures**
 
 *✈️ Discover destinations. Plan your journey. Organize your dream vacation.*
-
-© 2026 WanderWise Adventures. All Rights Reserved.
