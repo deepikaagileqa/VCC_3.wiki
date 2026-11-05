@@ -15,7 +15,6 @@
 6. [🧭 Basic Travel Planning Workflow](#-basic-travel-planning-workflow)
 7. [🔧 Troubleshooting](#-troubleshooting)
 8. [🔒 Security and Best Practices](#-security-and-best-practices)
-9. [📖 Related Wiki Pages](#-related-wiki-pages)
 
 ## 🌍 Introduction
 
@@ -180,15 +179,6 @@ Users should follow these general practices when accessing and using travel-plan
 - ✅ Confirm prices, reservations, schedules, and travel requirements directly with official providers.
 - 📁 Keep important travel information organized and secure.
 
-## 📖 Related Wiki Pages
-
-Explore the other WanderWise Adventures documentation pages:
-
-- 🤝 **[Contributing and Project Info](Contributing-and-project-info)** – Project information, contribution guidelines, and credits.
-- ✨ **[Feature and Usage](Feature-and-usage)** – Detailed information about application features and travel-planning activities.
-- 🏡 **[Home](Home)** – Project overview, description, goals, and application information.
-
----
 
 🌍 **WanderWise Adventures**
 
