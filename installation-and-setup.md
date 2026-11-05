@@ -183,5 +183,3 @@ Users should follow these general practices when accessing and using travel-plan
 🌍 **WanderWise Adventures**
 
 *✈️ Plan your journey. Discover new destinations. Organize your dream vacation.*
-
-© 2026 WanderWise Adventures. All Rights Reserved.
