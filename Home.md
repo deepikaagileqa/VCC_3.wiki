@@ -13,7 +13,6 @@
 4. [🗺️ Key Application Areas](#️-key-application-areas)
 5. [⭐ Benefits of WanderWise Adventures](#-benefits-of-wanderwise-adventures)
 6. [🚀 Getting Started](#-getting-started)
-7. [📖 Wiki Documentation](#-wiki-documentation)
 
 ## 🌍 Project Overview
 
