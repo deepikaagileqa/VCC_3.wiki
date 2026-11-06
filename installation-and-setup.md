@@ -134,6 +134,12 @@ The following workflow provides a suggested sequence for organizing a vacation u
 5. **🧳 Organize:** Review your destination choices, itinerary, and budget.
 6. **✈️ Prepare:** Check your final travel plans and independently confirm important arrangements with official providers.
 
+## 🎬 Installation Demo
+
+Watch the animated demonstration below to understand the installation and setup process for WanderWise Adventures.
+
+![WanderWise Adventures Installation Demo](https://raw.githubusercontent.com/deepikaagileqa/VCC_3/main/images/Wanderwise%20Adventures%20Setup%20Guide%20.gif)
+
 Following a structured planning approach can help users keep their vacation information organized.
 
 ## 🔧 Troubleshooting
