@@ -138,11 +138,11 @@ The following workflow provides a suggested sequence for organizing a vacation u
 
 Watch the animated demonstration below to understand the installation and setup process for WanderWise Adventures.
 
-![WanderWise Adventures Installation Demo 
+
 <img width="508" height="508" alt="Wanderwise Adventures Setup Guide (3)" src="https://github.com/user-attachments/assets/c801f49e-5b86-4f12-8f57-aaebbdace26f" />
 
 
-Following a structured planning approach can help users keep their vacation information organized.
+
 
 ## 🔧 Troubleshooting
 
