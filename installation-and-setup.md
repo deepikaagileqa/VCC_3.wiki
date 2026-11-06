@@ -1,9 +1,8 @@
 # ⚙️ WanderWise Adventures – Installation and Setup
-
-🧭 Explore: [[Home]] · [[Contributing-and-project-info]] · [[Feature-and-usage]] · [[installation-and-setup]]
-
 **🏢 Industry:** Travel & Tourism  
 **✈️ Project Type:** Travel Planning Application
+
+🧭 Explore: [[Home]] · [[Contributing-and-project-info]] · [[Feature-and-usage]] · [[installation-and-setup]]
 
 ## 📚 Table of Contents
 
