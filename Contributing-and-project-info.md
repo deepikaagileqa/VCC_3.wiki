@@ -1,5 +1,4 @@
 # 🤝 WanderWise Adventures – Contributing and Project Info
-
 **🏢 Industry:** Travel & Tourism  
 **✈️ Project Type:** Travel Planning Application
 
